@@ -97,6 +97,10 @@ html[lang="en"] .map3d .map-title[data-en]{display:block}
 .figure img{width:100%;height:auto;display:block;border-radius:var(--radius)}
 .figure figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
 .hero-logo{height:120px;width:auto;margin-bottom:24px;display:block;border-radius:8px}
+.hero-logos{display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-bottom:24px}
+.hero-logos .hero-logo{margin-bottom:0}
+.hero-wordmark{height:64px;width:auto;display:block}
+@media (max-width:520px){.hero-wordmark{height:44px}}
 .split{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center}
 ul.tags{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 ul.tags li{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:.88rem}
@@ -161,15 +165,18 @@ html[lang="en"] [data-en]{display:revert}
 
 <div class="hero" id="inicio">
   <div class="wrap">
-    <img class="hero-logo" src="https://noirlab.edu/public/media/archives/logos/svg/logo016.svg" alt="Logo de DESI" title="Logo: DESI. Crédito: NOIRLab" onerror="this.remove()">
+    <div class="hero-logos">
+      <img class="hero-logo" src="https://noirlab.edu/public/media/archives/logos/svg/logo016.svg" alt="Logo de DESI" title="Logo: DESI. Crédito: NOIRLab" onerror="this.remove()">
+      <img class="hero-wordmark" src="img/desi-mx-wordmark-white.png" alt="DESI-Mx">
+    </div>
     <div class="eyebrow">Dark Energy Spectroscopic Instrument</div>
     <h1 data-es>Mapeando el universo desde México</h1>
     <h1 data-en>Mapping the universe from Mexico</h1>
     <p class="lead" data-es><a href="https://desi.lbl.gov" rel="noopener">DESI</a> está construyendo el mapa tridimensional más grande del universo para entender la energía oscura. Un grupo de investigadoras, investigadores y estudiantes de instituciones mexicanas forma parte de la colaboración desde su inicio.</p>
     <p class="lead" data-en><a href="https://desi.lbl.gov" rel="noopener">DESI</a> is building the largest 3D map of the universe to understand dark energy. A group of researchers and students from Mexican institutions has been part of the collaboration since its beginning.</p>
     <div class="btns">
-      <a class="btn primary" href="#mexico"><span data-es>Conoce al grupo</span><span data-en>Meet the group</span></a>
-      <a class="btn ghost" href="#reunion"><span data-es>Reunión DESI 2026</span><span data-en>DESI 2026 Meeting</span></a>
+      <a class="btn primary" href="#mexico"><span data-es>Conoce al grupo DESI-Mx</span><span data-en>Meet the DESI-Mx group</span></a>
+      <a class="btn ghost" href="#reunion"><span data-es>Reunión DESI 2026 – UNAM</span><span data-en>DESI 2026 Meeting – UNAM</span></a>
     </div>
   </div>
 </div>
@@ -360,8 +367,8 @@ html[lang="en"] [data-en]{display:revert}
         <p data-es>El grupo mexicano organizó dos ediciones de la DESI Collaboration Meeting:</p>
         <p data-en>The Mexican group organized two editions of the DESI Collaboration Meeting:</p>
         <ul class="list">
-          <li><b>2024</b> · Cancún, Quintana Roo</li>
-          <li><b>2022</b> · Cancún, Quintana Roo</li>
+          <li><b>2024</b> · <span data-es>10–13 de diciembre</span><span data-en>December 10–13</span>, Cancún, Quintana Roo</li>
+          <li><b>2022</b> · <span data-es>5–9 de diciembre</span><span data-en>December 5–9</span>, Cancún, Quintana Roo</li>
         </ul>
       </div>
       <div class="card">
@@ -462,8 +469,8 @@ html[lang="en"] [data-en]{display:revert}
     <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
       <div class="card"><div class="num">63</div><p data-es>participantes históricos: investigadores, estudiantes e investigadores asociados</p><p data-en>members over time: researchers, students and associated researchers</p></div>
       <div class="card"><div class="num">6</div><p data-es>proyectos insignia con liderazgo mexicano, incluyendo escritura de artículos insignia y de soporte</p><p data-en>key projects led by Mexican researchers, including writing key and supporting papers</p></div>
-      <div class="card"><div class="num">300+</div><p data-es>artículos arbitrados</p><p data-en>peer-reviewed papers</p></div>
-      <div class="card"><div class="num">20,000+</div><p data-es>citas</p><p data-en>citations</p></div>
+      <div class="card"><div class="num">300+</div><p data-es>artículos arbitrados con autoría del grupo mexicano</p><p data-en>peer-reviewed papers co-authored by the Mexican group</p></div>
+      <div class="card"><div class="num">20,000+</div><p data-es>citas a los artículos con autoría del grupo mexicano</p><p data-en>citations to papers co-authored by the Mexican group</p></div>
     </div>
   </div>
 </section>
