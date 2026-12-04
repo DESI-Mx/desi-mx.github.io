@@ -119,6 +119,11 @@ ul.press small{display:block;color:var(--muted);font-size:.78rem}
 .card.highlight{border-color:var(--accent)}
 .card.highlight h3 a{color:var(--ink);text-decoration:none}
 .card.highlight h3 a:hover{color:var(--accent);text-decoration:underline}
+.public-acts{display:grid;gap:24px;grid-template-columns:1fr 200px;align-items:start}
+@media (max-width:640px){.public-acts{grid-template-columns:1fr}.poster{max-width:220px}}
+.poster{display:block;text-decoration:none;font-size:.85rem;font-weight:600;text-align:center;margin-top:14px}
+.poster img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);margin-bottom:6px;transition:transform .15s}
+.poster:hover img{transform:scale(1.02)}
 .note{font-size:.85rem;color:var(--muted);margin-top:18px}
 
 /* agenda */
@@ -324,8 +329,23 @@ html[lang="en"] [data-en]{display:revert}
         <h3 data-es>DESI Collaboration Winter Meeting 2026</h3><h3 data-en>DESI Collaboration Winter Meeting 2026</h3>
         <p data-es>La primera reunión de la colaboración en formato de sedes (hubs), en favor de la sustentabilidad: París y Ciudad de México. La sede mexicana, en el Instituto de Física de la UNAM, la organiza el grupo mexicano.</p>
         <p data-en>The collaboration's first meeting in a hub format, for the sake of sustainability: Paris and Mexico City. The Mexican hub, at the UNAM Institute of Physics, is organized by the Mexican group.</p>
-        <p class="soon" style="margin-top:10px" data-es>Actividades abiertas al público: próximamente.</p>
-        <p class="soon" style="margin-top:10px" data-en>Public activities: coming soon.</p>
+        <div class="public-acts">
+          <div>
+            <h3 style="margin-top:14px" data-es>Actividades abiertas al público</h3><h3 style="margin-top:14px" data-en>Activities open to the public</h3>
+            <ul class="press">
+            <li><b><span data-es>Lunes 7 dic · 13:00–14:30</span><span data-en>Monday Dec 7 · 13:00–14:30</span></b><br><strong>Open Mini-Workshop: Accessing Public DESI Data</strong> · <span data-es>Stephen Bailey y Jaime Forero</span><span data-en>Stephen Bailey and Jaime Forero</span><small><span data-es>Salón de juntas, Instituto de Astronomía (híbrido)</span><span data-en>Meeting room, Institute of Astronomy (hybrid)</span></small></li>
+            <li><b><span data-es>Lunes 7 dic · 15:00–16:00</span><span data-en>Monday Dec 7 · 15:00–16:00</span></b><br><strong>Astro/Cosmo Special Seminar</strong> · <span data-es>Ravi Sheth</span><span data-en>Ravi Sheth</span><small><span data-es>Auditorio del Instituto de Astronomía</span><span data-en>Auditorium, Institute of Astronomy</span></small></li>
+            <li><b><span data-es>Martes 8 dic · 12:00–13:00</span><span data-en>Tuesday Dec 8 · 12:00–13:00</span></b><br><strong>Beyond DESI: Perspectives for Cosmology</strong> · <span data-es>David Schlegel</span><span data-en>David Schlegel</span><small><span data-es>Sala de Eméritos, Instituto de Física</span><span data-en>Sala de Eméritos, Institute of Physics</span></small></li>
+            <li><b><span data-es>Jueves 10 dic · 17:00–18:00</span><span data-en>Thursday Dec 10 · 17:00–18:00</span></b><br><strong>5000 Eyes: Mapping the Universe with DESI — Premiere</strong> · <span data-es>Proyección del documental y panel con la directora</span><span data-en>Film screening and panel with the director</span><small><span data-es>Auditorio del Instituto de Astronomía</span><span data-en>Auditorium, Institute of Astronomy</span></small></li>
+            </ul>
+            <p class="note" style="margin-top:8px" data-es>Todas las actividades son en Ciudad Universitaria, UNAM.</p>
+            <p class="note" style="margin-top:8px" data-en>All activities take place at Ciudad Universitaria, UNAM.</p>
+          </div>
+          <a class="poster" href="img/desi-winter2026-actividades.jpg" download="DESI-Winter2026-actividades-publicas.jpg">
+            <img src="img/desi-winter2026-actividades-thumb.jpg" alt="Cartel de actividades abiertas al público, DESI Winter 2026, sede México" loading="lazy">
+            <span data-es>Descargar cartel ↓</span><span data-en>Download poster ↓</span>
+          </a>
+        </div>
       </div>
     </div>
 
