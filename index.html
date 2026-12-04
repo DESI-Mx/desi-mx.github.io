@@ -124,6 +124,7 @@ ul.press small{display:block;color:var(--muted);font-size:.78rem}
 .poster{display:block;text-decoration:none;font-size:.85rem;font-weight:600;text-align:center;margin-top:14px}
 .poster img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);margin-bottom:6px;transition:transform .15s}
 .poster:hover img{transform:scale(1.02)}
+@media (min-width:860px){ul.press-cols{columns:2;column-gap:32px}ul.press-cols li{break-inside:avoid}ul.press-cols li:first-child{border-top:1px solid var(--line)}}
 .note{font-size:.85rem;color:var(--muted);margin-top:18px}
 
 /* agenda */
@@ -187,8 +188,8 @@ html[lang="en"] [data-en]{display:revert}
     <div class="split">
       <div>
         <h2 data-es>¿Qué es DESI?</h2><h2 data-en>What is DESI?</h2>
-        <p data-es>DESI es un instrumento instalado en el telescopio Mayall de 4 metros, en Kitt Peak, Arizona. Con miles de fibras ópticas mide al mismo tiempo la luz de miles de galaxias y cuásares, y con ella su distancia. Así reconstruye cómo se ha expandido el universo durante miles de millones de años.</p>
-        <p data-en>DESI is an instrument on the 4-meter Mayall telescope at Kitt Peak, Arizona. Thousands of optical fibers measure the light of thousands of galaxies and quasars at once, and from it their distances. This reveals how the universe has expanded over billions of years.</p>
+        <p data-es><a href="https://desi.lbl.gov" rel="noopener">DESI</a> es un instrumento instalado en el telescopio Mayall de 4 metros, en Kitt Peak, Arizona. Con miles de fibras ópticas mide al mismo tiempo la luz de miles de galaxias y cuásares, y con ella su distancia. Así reconstruye cómo se ha expandido el universo durante miles de millones de años.</p>
+        <p data-en><a href="https://desi.lbl.gov" rel="noopener">DESI</a> is an instrument on the 4-meter Mayall telescope at Kitt Peak, Arizona. Thousands of optical fibers measure the light of thousands of galaxies and quasars at once, and from it their distances. This reveals how the universe has expanded over billions of years.</p>
         <p data-es>Para conocer más sobre la ciencia de DESI, visita la <a href="https://www.desi.lbl.gov/es/science-spanish/" rel="noopener">página en español de la colaboración DESI</a>.</p>
         <p data-en>To learn more about DESI science, visit the <a href="https://www.desi.lbl.gov/science/" rel="noopener">DESI collaboration website</a>.</p>
       </div>
@@ -199,9 +200,9 @@ html[lang="en"] [data-en]{display:revert}
       </figure>
     </div>
     <div class="grid g3" style="margin-top:28px">
-      <div class="card"><div class="num">47M+</div><p data-es>galaxias y cuásares medidos</p><p data-en>galaxies and quasars measured</p></div>
+      <div class="card"><div class="num"><span data-es>47+<small style="font-size:1rem"> millones</small></span><span data-en>47+<small style="font-size:1rem"> million</small></span></div><p data-es>galaxias y cuásares observados</p><p data-en>galaxies and quasars observed</p></div>
       <div class="card"><div class="num">5,000</div><p data-es>fibras ópticas robóticas</p><p data-en>robotic optical fibers</p></div>
-      <div class="card"><div class="num">11<small style="font-size:1rem"> mil M</small></div><p data-es>años de historia cósmica mapeados</p><p data-en>billion years of cosmic history mapped</p></div>
+      <div class="card"><div class="num"><span data-es>11<small style="font-size:1rem"> mil millones</small></span><span data-en>11<small style="font-size:1rem"> billion</small></span></div><p data-es>años de historia cósmica mapeados</p><p data-en>billion years of cosmic history mapped</p></div>
     </div>
     <figure class="figure map3d">
       <img src="https://www.desi.lbl.gov/wp-content/uploads/sites/8/2026/03/DESI-Y5-butterfly-cool-web-600x391.jpg" alt="Mapa tridimensional de DESI con millones de galaxias" loading="lazy">
@@ -217,16 +218,20 @@ html[lang="en"] [data-en]{display:revert}
 <section id="mexico">
   <div class="wrap">
     <h2 data-es>México en DESI</h2><h2 data-en>Mexico in DESI</h2>
-    <p class="lead" data-es>El grupo mexicano ha tenido papeles de liderazgo en los análisis de oscilaciones acústicas bariónicas (BAO) y de forma completa (Full-Shape) de los datos DR1, DR2 y DR3, en el Institutional Board, en muchos de los comités de la colaboración y en la divulgación de la ciencia.</p>
-    <p class="lead" data-en>The Mexican group has held leadership roles in the baryon acoustic oscillation (BAO) and Full-Shape analyses of the DR1, DR2 and DR3 data, on the Institutional Board, on many of the collaboration's committees and in science outreach.</p>
-    <ul class="tags">
+    <p class="lead" data-es>El grupo mexicano ha tenido papeles de liderazgo en los análisis de oscilaciones acústicas bariónicas (BAO) y de forma completa (Full-Shape) de los datos DR1, DR2 y DR3, así como en su interpretación en términos de modelos cosmológicos. A su vez, ha participado en el Institutional Board, en muchos de los comités de la colaboración y en la divulgación de la ciencia de DESI.</p>
+    <p class="lead" data-en>The Mexican group has held leadership roles in the baryon acoustic oscillation (BAO) and Full-Shape analyses of the DR1, DR2 and DR3 data, as well as in their interpretation in terms of cosmological models. It has also taken part in the Institutional Board, in many of the collaboration's committees and in DESI science outreach.</p>
+    <p style="margin-top:18px" data-es>Entre los temas más relevantes trabajados por el grupo mexicano están:</p>
+    <p style="margin-top:18px" data-en>Among the most relevant topics the Mexican group has worked on are:</p>
+    <ul class="tags" style="margin-top:8px">
       <li>BAO / Full-Shape</li><li>Lyman-α</li><li data-es>Gravedad modificada</li><li data-en>Modified gravity</li><li>Neutrinos</li>
       <li data-es>Energía oscura</li><li data-en>Dark energy</li><li data-es>Materia oscura</li><li data-en>Dark matter</li>
       <li data-es>Estadísticas de 2 y 3 puntos</li><li data-en>2- and 3-point statistics</li>
       <li data-es>Datos sintéticos</li><li data-en>Synthetic data</li><li data-es>Sinergias DESI-Rubin</li><li data-en>DESI-Rubin synergies</li>
+      <li data-es>Análisis de sistemáticos</li><li data-en>Systematics analysis</li><li data-es>Infraestructura de análisis</li><li data-en>Analysis infrastructure</li>
+      <li data-es>Selección de objetivos</li><li data-en>Target selection</li><li>DESI Run 2</li>
     </ul>
 
-    <h3 style="margin-top:40px" data-es>Personas</h3><h3 style="margin-top:40px" data-en>People</h3>
+    <h3 style="margin-top:40px" data-es>Investigadores</h3><h3 style="margin-top:40px" data-en>Researchers</h3>
     <div class="grid g3">
       <div class="card person"><div class="avatar"><img src="personas/aviles.jpg" alt="" onerror="this.remove()">AA</div><div><h3><a class="pname" href="https://www.fis.unam.mx/directorio/1765/alejandro-aviles-cervantes" rel="noopener">Alejandro Avilés</a></h3><p><a href="https://www.icf.unam.mx/" rel="noopener">ICF-UNAM</a></p><span class="badge">DESI Builder</span></div></div>
       <div class="card person"><div class="avatar"><img src="personas/cervantes.jpg" alt="" onerror="this.remove()">JC</div><div><h3>Jorge Cervantes-Cota</h3><p><a href="https://www.gob.mx/inin" rel="noopener">ININ</a></p></div></div>
@@ -399,8 +404,8 @@ html[lang="en"] [data-en]{display:revert}
       </div>
       <div class="card highlight">
         <h3><a href="https://desihigh.github.io/" rel="noopener">DESI High</a></h3>
-        <p data-es>La "preparatoria DESI": cuadernillos interactivos para que estudiantes de bachillerato aprendan cosmología trabajando con datos reales de DESI.</p>
-        <p data-en>"DESI High": interactive notebooks that let high-school students learn cosmology by working with real DESI data.</p>
+        <p data-es>La "preparatoria DESI": cuadernillos interactivos para que estudiantes de bachillerato aprendan cosmología trabajando con datos reales de DESI. El grupo mexicano ha participado desde su creación, incluso en eventos dedicados al proyecto en Estados Unidos y Latinoamérica.</p>
+        <p data-en>"DESI High": interactive notebooks that let high-school students learn cosmology by working with real DESI data. The Mexican group has taken part since its creation, including in events devoted to the project in the United States and Latin America.</p>
       </div>
     </div>
     <div class="grid g3">
@@ -430,16 +435,18 @@ html[lang="en"] [data-en]{display:revert}
         </ul>
       </div>
       <div class="card press-card"><h3 data-es>Prensa: DESI en medios mexicanos</h3><h3 data-en>Press: DESI in Mexican media</h3>
-        <ul class="press">
-          <li><a href="https://www.gaceta.unam.mx/la-expansion-del-universo-no-es-constante-en-el-tiempo/" rel="noopener">La expansión del Universo no es constante en el tiempo</a><small>Gaceta UNAM · 2025</small></li>
+        <ul class="press press-cols">
+          <li><a href="https://colnal.mx/noticias/la-distribucion-de-las-galaxias-nos-dice-como-crece-el-universo-axel-de-la-macorra/" rel="noopener">La distribución de las galaxias nos dice cómo crece el universo: Axel de la Macorra</a><small>Colegio Nacional · 2025</small></li>
           <li><a href="https://www.cronica.com.mx/academia/2025/03/27/la-expansion-del-universo-es-acelerada-pero-no-constante/" rel="noopener">La expansión del universo es acelerada, pero no constante</a><small>La Crónica de Hoy · 2025</small></li>
-          <li><a href="https://www.gaceta.unam.mx/estamos-ante-un-posible-cambio-de-paradigma-en-la-cosmologia/" rel="noopener">Estamos ante un posible cambio de paradigma en la cosmología</a><small>Gaceta UNAM</small></li>
-          <li><a href="https://www.unotv.com/ciencia-y-tecnologia/unam-colabora-en-proyecto-internacional-sobre-la-comprension-del-universo/" rel="noopener">UNAM colabora en proyecto internacional sobre la comprensión del universo</a><small>Uno TV</small></li>
-          <li><a href="https://www.gaceta.unam.mx/la-energia-oscura-evoluciona-con-el-tiempo/" rel="noopener">¿La energía oscura evoluciona con el tiempo?</a><small>Gaceta UNAM · 2024</small></li>
-          <li><a href="https://www.gaceta.unam.mx/desi-instrumento-para-crear-el-mapa-3d-mas-preciso-del-universo/" rel="noopener">DESI, instrumento para crear el mapa 3D más preciso del universo</a><small>Gaceta UNAM</small></li>
-          <li><a href="https://www.cronica.com.mx/academia/cuatro-instituciones-mexicanas-ayudan-elaborar-mapa-preciso-cosmos-3d.html" rel="noopener">Cuatro instituciones mexicanas ayudan a elaborar mapa preciso del cosmos en 3D</a><small>La Crónica de Hoy</small></li>
+          <li><a href="https://www.unotv.com/ciencia-y-tecnologia/unam-colabora-en-proyecto-internacional-sobre-la-comprension-del-universo/" rel="noopener">UNAM colabora en proyecto internacional sobre la comprensión del universo</a><small>Uno TV · 2025</small></li>
+          <li><a href="https://www.gaceta.unam.mx/estamos-ante-un-posible-cambio-de-paradigma-en-la-cosmologia/" rel="noopener">Estamos ante un posible cambio de paradigma en la cosmología</a><small>Gaceta UNAM · 2025</small></li>
+          <li><a href="https://periodicocorreo.com.mx/vida-publica/2024/nov/21/con-desi-cientificos-de-guanajuato-avanzan-para-confirmar-teoria-de-la-relatividad-de-einstein-115055.html" rel="noopener">Con DESI, científicos de Guanajuato avanzan para confirmar teoría de la relatividad de Einstein</a><small>Periódico Correo · 2024</small></li>
+          <li><a href="https://oem.com.mx/elsoldeleon/local/universidad-de-guanajuato-revela-avances-en-el-estudio-de-la-energia-oscura-y-la-gravedad-18452455" rel="noopener">Universidad de Guanajuato revela avances en el estudio de la energía oscura y la gravedad</a><small>El Sol de León · 2024</small></li>
+          <li><a href="https://www.cronica.com.mx/academia/presentan-mapa-3d-detallado-universo-proyecto-desi-mexico-participo.html" rel="noopener">Presentan el mapa 3D más detallado del Universo con proyecto DESI; México participó</a><small>La Crónica de Hoy · 2024</small></li>
+          <li><a href="https://www.cronica.com.mx/academia/cuatro-instituciones-mexicanas-ayudan-elaborar-mapa-preciso-cosmos-3d.html" rel="noopener">Cuatro instituciones mexicanas ayudan a elaborar el mapa más preciso del cosmos, en 3D</a><small>La Crónica de Hoy · 2023</small></li>
+          <li><a href="https://www.elnorte.com/alista-desi-rastreo-de-energia-oscura/ar1801543" rel="noopener">Alista DESI rastreo de energía oscura</a><small>El Norte · 2019</small></li>
           <li><a href="https://www.milenio.com/tecnologia/desi-apoyo-cientificos-de-guanajuato" rel="noopener">Desarrollan científicos guanajuatenses mapa del universo “DESI”</a><small>Milenio · 2019</small></li>
-          <li><a href="https://www.ugto.mx/noticias/noticiasrssen/13871-scientists-from-ug-collaborate-on-an-international-project-to-decipher-enigmas-of-the-universe" rel="noopener">Científicos de la UG colaboran en proyecto internacional para descifrar enigmas del universo</a><small>Universidad de Guanajuato · 2018</small></li>
+          <li><a href="https://enlacedigitalbajio.com/estado/cientificos-de-la-ug-colaboran-en-proyecto-internacional-para-descifrar-enigmas-del-universo/" rel="noopener">Científicos de la UG colaboran en proyecto internacional para descifrar enigmas del universo</a><small>Enlace Digital Bajío · 2018</small></li>
           <li><a href="https://www.jornada.com.mx/2015/10/13/ciencias/a02n1cie" rel="noopener">Mexicanos participan en proyecto internacional, que trabaja con telescopio de Arizona</a><small>La Jornada · 2015</small></li>
         </ul>
       </div>
@@ -449,11 +456,12 @@ html[lang="en"] [data-en]{display:revert}
 
 <section id="impacto">
   <div class="wrap">
-    <h2 data-es>El aporte de DESI a México</h2><h2 data-en>DESI's contribution to Mexico</h2>
-    <p class="lead" data-es>Formación de jóvenes científicos, acceso a datos e infraestructura de frontera, y presencia de México en decisiones de una colaboración internacional.</p>
-    <p class="lead" data-en>Training young scientists, access to frontier data and infrastructure, and a voice for Mexico in an international collaboration.</p>
-    <div class="grid g3">
-      <div class="card"><div class="num">45</div><p data-es>jóvenes investigadores y estudiantes han pasado por el grupo mexicano</p><p data-en>early-career researchers and students have been part of the Mexican group</p></div>
+    <h2 data-es>El aporte del grupo mexicano a DESI</h2><h2 data-en>The Mexican group's contribution to DESI</h2>
+    <p class="lead" data-es>Liderazgo en análisis clave de la colaboración, formación de nuevas generaciones de científicos y participación en las decisiones de DESI.</p>
+    <p class="lead" data-en>Leadership in key collaboration analyses, training new generations of scientists and a role in DESI's decisions.</p>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+      <div class="card"><div class="num">63</div><p data-es>participantes históricos: investigadores, estudiantes e investigadores asociados</p><p data-en>members over time: researchers, students and associated researchers</p></div>
+      <div class="card"><div class="num">6</div><p data-es>proyectos insignia con liderazgo mexicano, incluyendo escritura de artículos insignia y de soporte</p><p data-en>key projects led by Mexican researchers, including writing key and supporting papers</p></div>
       <div class="card"><div class="num">300+</div><p data-es>artículos arbitrados</p><p data-en>peer-reviewed papers</p></div>
       <div class="card"><div class="num">20,000+</div><p data-es>citas</p><p data-en>citations</p></div>
     </div>
