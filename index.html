@@ -116,6 +116,9 @@ ul.press li{padding:8px 0;border-top:1px solid var(--line);font-size:.9rem;line-
 ul.press li:first-child{border-top:0}
 ul.press small{display:block;color:var(--muted);font-size:.78rem}
 .card.press-card{grid-column:1/-1}
+.card.highlight{border-color:var(--accent)}
+.card.highlight h3 a{color:var(--ink);text-decoration:none}
+.card.highlight h3 a:hover{color:var(--accent);text-decoration:underline}
 .note{font-size:.85rem;color:var(--muted);margin-top:18px}
 
 /* agenda */
@@ -362,6 +365,24 @@ html[lang="en"] [data-en]{display:revert}
 <section id="divulgacion">
   <div class="wrap">
     <h2 data-es>Divulgación, artículos y prensa</h2><h2 data-en>Outreach, papers and press</h2>
+    <h3 data-es>Actividades destacadas</h3><h3 data-en>Featured activities</h3>
+    <div class="grid g3" style="margin-bottom:18px">
+      <div class="card highlight">
+        <h3><a href="https://www.imdb.com/title/tt6007076/" rel="noopener">Phantom of the Universe: The Hunt for Dark Matter</a></h3>
+        <p data-es>Documental para planetario sobre la búsqueda de la materia oscura. El grupo participó en su traducción al español, versión que se exhibió durante mucho tiempo en el Papalote Museo del Niño.</p>
+        <p data-en>A planetarium documentary about the hunt for dark matter. The group took part in its Spanish translation, which was shown for a long time at the Papalote Museo del Niño in Mexico City.</p>
+      </div>
+      <div class="card highlight">
+        <h3><a href="https://www.fddb.org/fulldome-shows/5000-eyes-mapping-the-universe-with-desi-2" rel="noopener">5000 Eyes: Mapping the Universe with DESI</a></h3>
+        <p data-es>Película para planetario sobre DESI, con un recorrido en 3D por sus datos. El grupo la ha llevado a más de 10 planetarios en el país.</p>
+        <p data-en>A planetarium film about DESI that flies through its data in 3D. The group has brought it to more than 10 planetariums across Mexico.</p>
+      </div>
+      <div class="card highlight">
+        <h3><a href="https://desihigh.github.io/" rel="noopener">DESI High</a></h3>
+        <p data-es>La "preparatoria DESI": cuadernillos interactivos para que estudiantes de bachillerato aprendan cosmología trabajando con datos reales de DESI.</p>
+        <p data-en>"DESI High": interactive notebooks that let high-school students learn cosmology by working with real DESI data.</p>
+      </div>
+    </div>
     <div class="grid g3">
       <div class="card press-card"><h3 data-es>Divulgación: artículos y libros</h3><h3 data-en>Outreach: articles and books</h3>
         <p data-es>Desde 2015, los integrantes del grupo han publicado más de 35 artículos de divulgación y libros. Una selección:</p>
